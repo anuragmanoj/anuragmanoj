@@ -2,6 +2,8 @@
 
 Founder of **[Kalki AI](https://github.com/mykalkiai)** (`mykalkiai.com`) — building private-first personal computing centered on local encrypted custody, low-latency voice interaction, edge model execution, and cross-platform companion apps.
 
+**Live Benchmark & Case-Study Hub:** [`anuragmanoj.github.io`](https://anuragmanoj.github.io/) — Zero-JS, strict-CSP, WCAG 2.2 static site generated in Rust.
+
 ## Focus Areas
 
 - **Local-First Privacy & Cryptography:** Encrypted user custody, strict egress guards, and roadmap toward hybrid post-quantum primitives.
@@ -11,6 +13,7 @@ Founder of **[Kalki AI](https://github.com/mykalkiai)** (`mykalkiai.com`) — bu
 
 ## Links
 
+- Portfolio & Benchmarks: [`anuragmanoj.github.io`](https://anuragmanoj.github.io/)
 - Organization: [`github.com/mykalkiai`](https://github.com/mykalkiai)
 - Overview Site: [`mykalkiai.github.io`](https://mykalkiai.github.io)
 - Website: [`mykalkiai.com`](https://mykalkiai.com)
